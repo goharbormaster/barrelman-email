@@ -1,5 +1,7 @@
 # Email Barrelman
 
+<a href="#contributors"><img src="https://img.shields.io/badge/all_contributors-0-orange.svg?style=flat-square" alt="All Contributors"></a>
+
 Delivers HarborMaster alerts as plain-text email over SMTP (STARTTLS by default).
 
 Subject: `[<SEVERITY>] <alert title>`. Body: the alert body (job error, or your rendered template), followed by cluster, job, event, and time lines.
@@ -61,3 +63,16 @@ Built by `cmd/tools/buildplugins` into `plugins/barrelmen/<os>/<arch>/email.hbp`
 - **Message templates:** set the reserved `template` connection key (same editor) to customize the body with a Go `text/template` over the alert fields (`.Title`, `.Severity`, `.Domain`, `.Labels.scope`, …) — see the [Barrelmen documentation](../../../docs/barrelmen.md#message-templates). The subject line is always generated as `[<SEVERITY>] <title>`.
 - Connections time out after 30s; the host retries a failed delivery once.
 - The password is stored write-only (redacted in API responses).
+
+
+## Contributors
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification. Contributions of any kind welcome!
